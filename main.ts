@@ -22,7 +22,7 @@ const caps: DossierCaps = {
 };
 try {
   writeFileSync(join(out, 'dossier.json'), buildDossier(out, caps));
-  console.log('Snowpost dossier written to', out, '(3 levels, 5/7/9 differences)');
+  console.log('Snowpost — 雪夜邮局 dossier written to', out, '(3 levels, 5/7/9 differences, hints + star rating)');
 } catch (err) {
   if (err instanceof DossierError) { console.error(err.message); process.exit(1); }
   throw err;
